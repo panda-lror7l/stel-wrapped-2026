@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026 STELLIVE WRAPPED · 스텔라이브 연말 결산</title>
+<meta name="description" content="2026년 스텔라이브의 방송 시간과 노래를 숫자로 접어 본 비공식 팬 결산 페이지입니다.">
+<meta name="theme-color" content="#07070c">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2026 STELLIVE WRAPPED · 스텔라이브 연말 결산">
+<meta property="og:description" content="2026년 스텔라이브는 이만큼 켜져 있었어요. 방송 시간·노래·커버를 숫자로 접어 본 비공식 팬 결산.">
+<meta property="og:url" content="https://panda-lror7l.github.io/stel-wrapped-2026/">
+<meta property="og:image" content="https://panda-lror7l.github.io/stel-wrapped-2026/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="backdrop" aria-hidden="true">
+  <span class="orb orb-a"></span>
+  <span class="orb orb-b"></span>
+  <span class="orb orb-c"></span>
+</div>
+
+<div class="app" id="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span class="brand-text">2026 STELLIVE WRAPPED</span>
+      <span class="brand-tag">비공식 팬 결산</span>
+    </div>
+    <button type="button" class="ghost-btn" id="overviewBtn" aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+      <span>전체 요약</span>
+    </button>
+  </header>
+
+  <div class="progress" id="progress" role="tablist" aria-label="슬라이드 진행"></div>
+
+  <button type="button" class="side-btn prev" id="sidePrev" aria-label="이전 슬라이드">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <button type="button" class="side-btn next" id="sideNext" aria-label="다음 슬라이드">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+
+  <main class="stage" id="stage">
+    <div class="track" id="track">
+
+      <section class="slide slide-intro" id="slide-1" data-accent="#8b7cf6" data-accent2="#ff6ea9">
+        <div class="slide-inner">
+          <div class="intro-orbit" id="introOrbit" aria-hidden="true"></div>
+          <p class="eyebrow reveal" style="--d:80">2026 STELLIVE WRAPPED</p>
+          <h1 class="intro-title">
+            <span class="intro-year reveal" style="--d:180">2026</span>
+            <span class="intro-word reveal" style="--d:300">WRAPPED</span>
+          </h1>
+          <p class="intro-sub reveal" style="--d:440">스텔라이브가 올해 함께 켠 1년을<br><strong>숫자로 접어</strong> 봤어요.</p>
+          <div class="intro-meta reveal" style="--d:560">
+            <span class="badge">비공식 팬 제작</span>
+            <span class="dot-sep" aria-hidden="true">·</span>
+            <span id="introRange">2026. 1. 1 — 12. 18</span>
+          </div>
+          <p class="swipe-hint reveal" style="--d:700">
+            <span>옆으로 넘겨 보세요</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </p>
+        </div>
+      </section>
+
+      <section class="slide slide-totals" id="slide-2" data-accent="#6d8bff" data-accent2="#b06cff">
+        <div class="slide-inner">
+          <p class="kicker reveal" style="--d:40">2026, 한 해 동안</p>
+          <h2 class="slide-title reveal" style="--d:100">스텔라이브는 이만큼<br>켜져 있었어요</h2>
+          <div class="hero-stat reveal" style="--d:220">
+            <span class="hero-num" id="totHours">19,420.4</span>
+            <span class="hero-unit">시간</span>
+            <p class="hero-sub">2026. 1. 1 — 12. 18, 남아 있는 방송을 전부 더했어요</p>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-card reveal" style="--d:340">
+              <span class="stat-ico" aria-hidden="true">📺</span>
+              <strong id="totCount">3,114</strong>
+              <span>방송 횟수</span>
+              <small id="totAvgStream">평균 6.2시간</small>
+            </div>
+            <div class="stat-card reveal" style="--d:420">
+              <span class="stat-ico" aria-hidden="true">🎵</span>
+              <strong id="totSongs">1,157</strong>
+              <span>새 노래 영상</span>
+              <small id="totSongsSub">커버 136 · 라이브 1,020</small>
+            </div>
+            <div class="stat-card reveal" style="--d:500">
+              <span class="stat-ico" aria-hidden="true">💫</span>
+              <strong id="totMembers">15</strong>
+              <span>함께한 멤버</span>
+              <small id="totMembersSub">4기 어비스 합류</small>
+            </div>
+          </div>
+          <p class="fine-print reveal" style="--d:600" id="totFoot"></p>
+        </div>
+      </section>
+
+      <section class="slide slide-ranking" id="slide-3" data-accent="#ff9f6e" data-accent2="#ff5f9e">
+        <div class="slide-inner">
+          <p class="kicker reveal" style="--d:40">방송 시간 랭킹</p>
+          <h2 class="slide-title reveal" style="--d:100">올해 방송 시간이<br>가장 길었던 멤버 TOP 15</h2>
+          <ol class="rank-list" id="rankList"></ol>
+          <p class="fine-print reveal" style="--d:660">2026년 방송 시간 합계 기준 · 막대 길이는 1위 대비 비율 · 작은 숫자는 방송 횟수</p>
+        </div>
+      </section>
+
+      <section class="slide slide-monthly" id="slide-4" data-accent="#ffb547" data-accent2="#ff5d73">
+        <div class="slide-inner">
+          <p class="kicker reveal" style="--d:40">월별 방송 열기</p>
+          <h2 class="slide-title reveal" style="--d:100">가장 뜨거웠던 달은<br><span id="hotTitle">11월</span>이었어요</h2>
+          <div class="month-chart reveal" id="monthChart" style="--d:200"></div>
+          <div class="insight-row">
+            <div class="insight reveal" style="--d:380">
+              <span>가장 뜨거웠던 달</span>
+              <strong id="insHot">11월</strong>
+              <small id="insHotSub">2,238.7시간 · 349회</small>
+            </div>
+            <div class="insight reveal" style="--d:460">
+              <span>하루 최다 방송 시간</span>
+              <strong id="insDay">11월 8일</strong>
+              <small id="insDaySub">18방송 · 138.1시간</small>
+            </div>
+            <div class="insight reveal" style="--d:540">
+              <span>4기 어비스 합류</span>
+              <strong id="insGen4">10월 17일</strong>
+              <small id="insGen4Sub">데뷔 2개월 만에 1,429시간</small>
+            </div>
+          </div>
+          <p class="fine-print reveal" style="--d:620">* 12월은 18일까지 집계했어요 · 막대는 달별 총 방송 시간</p>
+        </div>
+      </section>
+
+      <section class="slide slide-songs" id="slide-5" data-accent="#4fd1c5" data-accent2="#7b8cff">
+        <div class="slide-inner">
+          <p class="kicker reveal" style="--d:40">노래 &amp; 커버</p>
+          <h2 class="slide-title reveal" style="--d:100">노래도 커버도<br>쏟아진 한 해</h2>
+          <div class="song-hero reveal" style="--d:200">
+            <div class="song-big">
+              <strong id="songCoverBig">136</strong>
+              <span>2026년 새 커버 영상</span>
+            </div>
+            <div class="song-side" id="songSide"></div>
+          </div>
+          <div class="cover-block reveal" style="--d:320">
+            <h3>커버 많이 부른 멤버</h3>
+            <div class="cover-chips" id="coverChips"></div>
+          </div>
+          <div class="release-block reveal" style="--d:420">
+            <h3>2026 오리지널 발매 <span id="relCount">8곡</span></h3>
+            <ul class="release-list" id="releaseList"></ul>
+          </div>
+          <p class="fine-print reveal" style="--d:540" id="songsFoot"></p>
+        </div>
+      </section>
+
+      <section class="slide slide-member" id="slide-6" data-accent="#ad97f3" data-accent2="#ff8ca1">
+        <div class="slide-inner">
+          <p class="kicker reveal" style="--d:40">멤버별 미니 결산</p>
+          <h2 class="slide-title reveal" style="--d:100">15명, 각자의 2026</h2>
+          <div class="member-picker reveal" id="memberPicker" role="tablist" aria-label="멤버 선택" style="--d:180"></div>
+          <div class="member-card reveal" id="memberCard" aria-live="polite" style="--d:260"></div>
+          <p class="fine-print reveal" style="--d:340">멤버를 고르면 카드와 배경 테마가 그 멤버 대표색으로 바뀌어요 · 숫자는 2026년 방송 시간 기준</p>
+        </div>
+      </section>
+
+      <section class="slide slide-ending" id="slide-7" data-accent="#f6c453" data-accent2="#ff7ab6">
+        <div class="slide-inner">
+          <p class="kicker reveal" style="--d:40">2026 WRAPPED</p>
+          <h2 class="slide-title reveal" style="--d:100">올해도 수고했어요,<br>2027년에도 같이 봐요</h2>
+          <div class="summary-card reveal" id="summaryCard" style="--d:200"></div>
+          <div class="share-actions reveal" style="--d:320">
+            <button type="button" class="btn primary" id="shareBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+              공유하기
+            </button>
+            <button type="button" class="btn" id="copyBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+              링크 복사
+            </button>
+            <button type="button" class="btn" id="saveBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>
+              이미지 저장
+            </button>
+          </div>
+          <button type="button" class="link-btn reveal" id="replayBtn" style="--d:380">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+            처음부터 다시 보기
+          </button>
+          <div class="ending-foot reveal" style="--d:440">
+            <p class="unofficial">비공식 팬 제작 페이지 · 스텔라이브 및 치지직과 관계없는 팬 결산입니다.</p>
+            <p class="source" id="endSources"></p>
+            <p class="source" id="endNote"></p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="nav" id="nav">
+    <button type="button" class="nav-btn" id="prevBtn" aria-label="이전 슬라이드">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <div class="dots" id="dots" role="tablist" aria-label="슬라이드 위치"></div>
+    <button type="button" class="nav-btn" id="nextBtn" aria-label="다음 슬라이드">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </footer>
+</div>
+
+<div class="overview" id="overview" hidden>
+  <header class="ov-top">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span class="brand-text">2026 STELLIVE WRAPPED</span>
+      <span class="brand-tag">비공식 팬 결산</span>
+    </div>
+    <button type="button" class="ghost-btn" id="ovCloseBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      <span>스토리로 보기</span>
+    </button>
+  </header>
+  <div class="ov-wrap" id="ovWrap"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
